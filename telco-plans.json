@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06",
- "count": 354,
+ "updated": "2026-12-13",
+ "count": 440,
  "plans": [
   {
    "id": 5050,
@@ -573,7 +573,7 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 7900,
+   "promo": 2000,
    "months": 7,
    "after": 18900,
    "isPromo": true
@@ -585,7 +585,7 @@
    "data": "10GB",
    "dataGb": 10.0,
    "voiceUnlim": true,
-   "promo": 9900,
+   "promo": 4900,
    "months": 7,
    "after": 20900,
    "isPromo": true
@@ -597,7 +597,7 @@
    "data": "15GB",
    "dataGb": 15.0,
    "voiceUnlim": false,
-   "promo": 10900,
+   "promo": 5900,
    "months": 7,
    "after": 26400,
    "isPromo": true
@@ -609,7 +609,7 @@
    "data": "15GB",
    "dataGb": 15.0,
    "voiceUnlim": false,
-   "promo": 14900,
+   "promo": 8900,
    "months": 7,
    "after": 29900,
    "isPromo": true
@@ -621,7 +621,7 @@
    "data": "11GB",
    "dataGb": 11.0,
    "voiceUnlim": true,
-   "promo": 14900,
+   "promo": 9900,
    "months": 7,
    "after": 36300,
    "isPromo": true
@@ -633,7 +633,7 @@
    "data": "100GB",
    "dataGb": 100.0,
    "voiceUnlim": true,
-   "promo": 21000,
+   "promo": 14900,
    "months": 7,
    "after": 45100,
    "isPromo": true
@@ -645,7 +645,7 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 3000,
+   "promo": 2000,
    "months": 7,
    "after": 27500,
    "isPromo": true
@@ -657,7 +657,7 @@
    "data": "10GB",
    "dataGb": 10.0,
    "voiceUnlim": true,
-   "promo": 3000,
+   "promo": 1900,
    "months": 7,
    "after": 33000,
    "isPromo": true
@@ -669,7 +669,7 @@
    "data": "15GB",
    "dataGb": 15.0,
    "voiceUnlim": false,
-   "promo": 6000,
+   "promo": 3900,
    "months": 7,
    "after": 37400,
    "isPromo": true
@@ -681,7 +681,7 @@
    "data": "11GB",
    "dataGb": 11.0,
    "voiceUnlim": true,
-   "promo": 6900,
+   "promo": 5500,
    "months": 7,
    "after": 48400,
    "isPromo": true
@@ -693,7 +693,7 @@
    "data": "100GB",
    "dataGb": 100.0,
    "voiceUnlim": true,
-   "promo": 12900,
+   "promo": 10900,
    "months": 7,
    "after": 55000,
    "isPromo": true
@@ -813,7 +813,7 @@
    "data": "20GB",
    "dataGb": 20.0,
    "voiceUnlim": false,
-   "promo": 6900,
+   "promo": 6500,
    "months": null,
    "after": null,
    "isPromo": false
@@ -1437,7 +1437,7 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 10,
+   "promo": 1900,
    "months": 7,
    "after": 20900,
    "isPromo": true
@@ -1547,7 +1547,7 @@
    "voiceUnlim": true,
    "promo": 8300,
    "months": 7,
-   "after": 51700,
+   "after": 60500,
    "isPromo": true
   },
   {
@@ -1557,7 +1557,7 @@
    "data": "150GB",
    "dataGb": 150.0,
    "voiceUnlim": true,
-   "promo": 10300,
+   "promo": 9900,
    "months": 7,
    "after": 60500,
    "isPromo": true
@@ -1716,30 +1716,6 @@
    "promo": 1990,
    "months": 12,
    "after": 21000,
-   "isPromo": true
-  },
-  {
-   "id": 5552,
-   "mvno": "유니컴즈",
-   "net": "SKT",
-   "data": "5GB",
-   "dataGb": 5.0,
-   "voiceUnlim": false,
-   "promo": 10,
-   "months": 24,
-   "after": 16500,
-   "isPromo": true
-  },
-  {
-   "id": 5562,
-   "mvno": "유니컴즈",
-   "net": "LGU+",
-   "data": "4.5GB",
-   "dataGb": 4.5,
-   "voiceUnlim": false,
-   "promo": 10,
-   "months": 6,
-   "after": 14300,
    "isPromo": true
   },
   {
@@ -1929,7 +1905,7 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 3000,
+   "promo": 2000,
    "months": 7,
    "after": 28600,
    "isPromo": true
@@ -1941,7 +1917,7 @@
    "data": "10GB",
    "dataGb": 10.0,
    "voiceUnlim": true,
-   "promo": 3900,
+   "promo": 1900,
    "months": 7,
    "after": 31900,
    "isPromo": true
@@ -1953,7 +1929,7 @@
    "data": "100GB",
    "dataGb": 100.0,
    "voiceUnlim": true,
-   "promo": 15900,
+   "promo": 13900,
    "months": 7,
    "after": 55000,
    "isPromo": true
@@ -1965,7 +1941,7 @@
    "data": "11GB",
    "dataGb": 11.0,
    "voiceUnlim": true,
-   "promo": 9900,
+   "promo": 7900,
    "months": 7,
    "after": 48400,
    "isPromo": true
@@ -1977,7 +1953,7 @@
    "data": "15GB",
    "dataGb": 15.0,
    "voiceUnlim": false,
-   "promo": 6000,
+   "promo": 2900,
    "months": 7,
    "after": 37400,
    "isPromo": true
@@ -1989,7 +1965,7 @@
    "data": "15GB",
    "dataGb": 15.0,
    "voiceUnlim": false,
-   "promo": 7900,
+   "promo": 5900,
    "months": 7,
    "after": 41800,
    "isPromo": true
@@ -2145,7 +2121,7 @@
    "data": "8GB",
    "dataGb": 8.0,
    "voiceUnlim": false,
-   "promo": 770,
+   "promo": 550,
    "months": null,
    "after": null,
    "isPromo": false
@@ -2301,7 +2277,7 @@
    "data": "11GB",
    "dataGb": 11.0,
    "voiceUnlim": true,
-   "promo": 13000,
+   "promo": 7700,
    "months": 7,
    "after": 46200,
    "isPromo": true
@@ -2313,7 +2289,7 @@
    "data": "100GB",
    "dataGb": 100.0,
    "voiceUnlim": true,
-   "promo": 18000,
+   "promo": 17000,
    "months": 7,
    "after": 53900,
    "isPromo": true
@@ -2325,7 +2301,7 @@
    "data": "15GB",
    "dataGb": 15.0,
    "voiceUnlim": false,
-   "promo": 6000,
+   "promo": 2200,
    "months": 7,
    "after": 36300,
    "isPromo": true
@@ -2337,7 +2313,7 @@
    "data": "15GB",
    "dataGb": 15.0,
    "voiceUnlim": false,
-   "promo": 9000,
+   "promo": 5500,
    "months": 7,
    "after": 40700,
    "isPromo": true
@@ -2349,7 +2325,7 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 0,
+   "promo": 7700,
    "months": 7,
    "after": 26400,
    "isPromo": true
@@ -2427,13 +2403,145 @@
    "isPromo": false
   },
   {
+   "id": 6076,
+   "mvno": "KCT (티플러스)",
+   "net": "LGU+",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 13900,
+   "months": 24,
+   "after": 22000,
+   "isPromo": true
+  },
+  {
+   "id": 6079,
+   "mvno": "KCT (티플러스)",
+   "net": "LGU+",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 13900,
+   "months": 24,
+   "after": 22000,
+   "isPromo": true
+  },
+  {
+   "id": 6083,
+   "mvno": "KCT (티플러스)",
+   "net": "LGU+",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 11900,
+   "months": 24,
+   "after": 22000,
+   "isPromo": true
+  },
+  {
+   "id": 6087,
+   "mvno": "KCT (티플러스)",
+   "net": "LGU+",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 13900,
+   "months": 24,
+   "after": 22000,
+   "isPromo": true
+  },
+  {
+   "id": 6095,
+   "mvno": "KCT (티플러스)",
+   "net": "LGU+",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 12900,
+   "months": 24,
+   "after": 22000,
+   "isPromo": true
+  },
+  {
+   "id": 6108,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 2000,
+   "months": 7,
+   "after": 29700,
+   "isPromo": true
+  },
+  {
+   "id": 6109,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 8900,
+   "months": 7,
+   "after": 48400,
+   "isPromo": true
+  },
+  {
+   "id": 6110,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 14900,
+   "months": 7,
+   "after": 55000,
+   "isPromo": true
+  },
+  {
+   "id": 6111,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 3900,
+   "months": 7,
+   "after": 35200,
+   "isPromo": true
+  },
+  {
+   "id": 6112,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 12900,
+   "months": 7,
+   "after": 51700,
+   "isPromo": true
+  },
+  {
+   "id": 6113,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 16900,
+   "months": 7,
+   "after": 59400,
+   "isPromo": true
+  },
+  {
    "id": 6117,
    "mvno": "KCT (티플러스)",
    "net": "SKT",
    "data": "11GB",
    "dataGb": 11.0,
    "voiceUnlim": true,
-   "promo": 9900,
+   "promo": 4900,
    "months": 7,
    "after": 39600,
    "isPromo": true
@@ -2445,7 +2553,7 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 3000,
+   "promo": 2000,
    "months": 7,
    "after": 25300,
    "isPromo": true
@@ -2457,9 +2565,153 @@
    "data": "100GB",
    "dataGb": 100.0,
    "voiceUnlim": true,
-   "promo": 15900,
+   "promo": 10900,
    "months": 7,
    "after": 48400,
+   "isPromo": true
+  },
+  {
+   "id": 6122,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 2000,
+   "months": 7,
+   "after": 28600,
+   "isPromo": true
+  },
+  {
+   "id": 6123,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "10GB",
+   "dataGb": 10.0,
+   "voiceUnlim": true,
+   "promo": 3000,
+   "months": 7,
+   "after": 30800,
+   "isPromo": true
+  },
+  {
+   "id": 6124,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 4900,
+   "months": 7,
+   "after": 35200,
+   "isPromo": true
+  },
+  {
+   "id": 6125,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 7900,
+   "months": 7,
+   "after": 38500,
+   "isPromo": true
+  },
+  {
+   "id": 6126,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 9900,
+   "months": 7,
+   "after": 42900,
+   "isPromo": true
+  },
+  {
+   "id": 6127,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 15900,
+   "months": 7,
+   "after": 51700,
+   "isPromo": true
+  },
+  {
+   "id": 6129,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 2000,
+   "months": 7,
+   "after": 29700,
+   "isPromo": true
+  },
+  {
+   "id": 6130,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "10GB",
+   "dataGb": 10.0,
+   "voiceUnlim": true,
+   "promo": 3000,
+   "months": 7,
+   "after": 33000,
+   "isPromo": true
+  },
+  {
+   "id": 6131,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 4900,
+   "months": 7,
+   "after": 39600,
+   "isPromo": true
+  },
+  {
+   "id": 6132,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 7900,
+   "months": 7,
+   "after": 41800,
+   "isPromo": true
+  },
+  {
+   "id": 6133,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 9900,
+   "months": 7,
+   "after": 48400,
+   "isPromo": true
+  },
+  {
+   "id": 6134,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 15900,
+   "months": 7,
+   "after": 55000,
    "isPromo": true
   },
   {
@@ -2577,7 +2829,7 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 3000,
+   "promo": 2000,
    "months": 7,
    "after": 23100,
    "isPromo": true
@@ -2589,7 +2841,7 @@
    "data": "10GB",
    "dataGb": 10.0,
    "voiceUnlim": true,
-   "promo": 5000,
+   "promo": 4000,
    "months": 7,
    "after": 28600,
    "isPromo": true
@@ -2601,7 +2853,7 @@
    "data": "15GB",
    "dataGb": 15.0,
    "voiceUnlim": false,
-   "promo": 7000,
+   "promo": 5000,
    "months": 7,
    "after": 30800,
    "isPromo": true
@@ -2613,7 +2865,7 @@
    "data": "15GB",
    "dataGb": 15.0,
    "voiceUnlim": false,
-   "promo": 11000,
+   "promo": 9000,
    "months": 7,
    "after": 35200,
    "isPromo": true
@@ -2625,7 +2877,7 @@
    "data": "11GB",
    "dataGb": 11.0,
    "voiceUnlim": true,
-   "promo": 13000,
+   "promo": 10000,
    "months": 7,
    "after": 38500,
    "isPromo": true
@@ -2637,7 +2889,7 @@
    "data": "100GB",
    "dataGb": 100.0,
    "voiceUnlim": true,
-   "promo": 19000,
+   "promo": 13000,
    "months": 7,
    "after": 47300,
    "isPromo": true
@@ -2649,7 +2901,7 @@
    "data": "95GB",
    "dataGb": 95.0,
    "voiceUnlim": true,
-   "promo": 28600,
+   "promo": 29700,
    "months": 24,
    "after": 48400,
    "isPromo": true
@@ -2805,7 +3057,7 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 3000,
+   "promo": 2000,
    "months": 7,
    "after": 23100,
    "isPromo": true
@@ -2865,10 +3117,58 @@
    "data": "110GB",
    "dataGb": 110.0,
    "voiceUnlim": true,
-   "promo": 12300,
+   "promo": 14500,
    "months": 7,
    "after": 48400,
    "isPromo": true
+  },
+  {
+   "id": 6411,
+   "mvno": "케이티엠모바일",
+   "net": "KT",
+   "data": "4.5GB",
+   "dataGb": 4.5,
+   "voiceUnlim": true,
+   "promo": 6400,
+   "months": null,
+   "after": null,
+   "isPromo": false
+  },
+  {
+   "id": 6412,
+   "mvno": "케이티엠모바일",
+   "net": "KT",
+   "data": "4.5GB",
+   "dataGb": 4.5,
+   "voiceUnlim": true,
+   "promo": 7400,
+   "months": null,
+   "after": null,
+   "isPromo": false
+  },
+  {
+   "id": 6413,
+   "mvno": "케이티엠모바일",
+   "net": "KT",
+   "data": "3GB",
+   "dataGb": 3.0,
+   "voiceUnlim": true,
+   "promo": 6400,
+   "months": null,
+   "after": null,
+   "isPromo": false
+  },
+  {
+   "id": 6414,
+   "mvno": "케이티엠모바일",
+   "net": "KT",
+   "data": "6GB",
+   "dataGb": 6.0,
+   "voiceUnlim": false,
+   "promo": 6400,
+   "months": null,
+   "after": null,
+   "isPromo": false
   },
   {
    "id": 6419,
@@ -2881,6 +3181,42 @@
    "months": null,
    "after": null,
    "isPromo": false
+  },
+  {
+   "id": 6425,
+   "mvno": "KCT (티플러스)",
+   "net": "LGU+",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 11900,
+   "months": 7,
+   "after": 48400,
+   "isPromo": true
+  },
+  {
+   "id": 6426,
+   "mvno": "KCT (티플러스)",
+   "net": "LGU+",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 13900,
+   "months": 7,
+   "after": 55000,
+   "isPromo": true
+  },
+  {
+   "id": 6427,
+   "mvno": "KCT (티플러스)",
+   "net": "LGU+",
+   "data": "0GB",
+   "dataGb": 0.0,
+   "voiceUnlim": true,
+   "promo": 13900,
+   "months": 7,
+   "after": 55000,
+   "isPromo": true
   },
   {
    "id": 6429,
@@ -2907,6 +3243,54 @@
    "isPromo": false
   },
   {
+   "id": 6467,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": true,
+   "promo": 15070,
+   "months": 7,
+   "after": 35530,
+   "isPromo": true
+  },
+  {
+   "id": 6561,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 11900,
+   "months": 7,
+   "after": 48400,
+   "isPromo": true
+  },
+  {
+   "id": 6562,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 17900,
+   "months": 7,
+   "after": 55000,
+   "isPromo": true
+  },
+  {
+   "id": 6563,
+   "mvno": "KCT (티플러스)",
+   "net": "SKT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 3000,
+   "months": 7,
+   "after": 29700,
+   "isPromo": true
+  },
+  {
    "id": 6566,
    "mvno": "아시아모바일",
    "net": "LGU+",
@@ -2925,7 +3309,7 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 10450,
+   "promo": 13200,
    "months": 24,
    "after": 22000,
    "isPromo": true
@@ -2979,6 +3363,54 @@
    "isPromo": true
   },
   {
+   "id": 6721,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 2500,
+   "months": 7,
+   "after": 10200,
+   "isPromo": true
+  },
+  {
+   "id": 6750,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 12760,
+   "months": 7,
+   "after": 27500,
+   "isPromo": true
+  },
+  {
+   "id": 6754,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 18700,
+   "months": 7,
+   "after": 42790,
+   "isPromo": true
+  },
+  {
+   "id": 6759,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 16500,
+   "months": 7,
+   "after": 42790,
+   "isPromo": true
+  },
+  {
    "id": 6760,
    "mvno": "고고팩토리",
    "net": "SKT",
@@ -3009,7 +3441,7 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 10,
+   "promo": 1500,
    "months": 7,
    "after": 22000,
    "isPromo": true
@@ -3057,7 +3489,7 @@
    "data": "95GB",
    "dataGb": 95.0,
    "voiceUnlim": true,
-   "promo": 7900,
+   "promo": 6500,
    "months": 7,
    "after": 50600,
    "isPromo": true
@@ -3165,7 +3597,7 @@
    "data": "0GB",
    "dataGb": 0.0,
    "voiceUnlim": true,
-   "promo": 19800,
+   "promo": 22000,
    "months": 7,
    "after": 45100,
    "isPromo": true
@@ -3177,7 +3609,7 @@
    "data": "100GB",
    "dataGb": 100.0,
    "voiceUnlim": true,
-   "promo": 19800,
+   "promo": 22000,
    "months": 7,
    "after": 45100,
    "isPromo": true
@@ -3213,7 +3645,7 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 0,
+   "promo": 12100,
    "months": 7,
    "after": 22000,
    "isPromo": true
@@ -3381,7 +3813,7 @@
    "data": "150GB",
    "dataGb": 150.0,
    "voiceUnlim": true,
-   "promo": 29150,
+   "promo": 30800,
    "months": 24,
    "after": 53900,
    "isPromo": true
@@ -3459,13 +3891,97 @@
    "isPromo": true
   },
   {
+   "id": 7069,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "5GB",
+   "dataGb": 5.0,
+   "voiceUnlim": true,
+   "promo": 2200,
+   "months": null,
+   "after": null,
+   "isPromo": false
+  },
+  {
+   "id": 7070,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 3300,
+   "months": null,
+   "after": null,
+   "isPromo": false
+  },
+  {
+   "id": 7071,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 3090,
+   "months": 7,
+   "after": 10900,
+   "isPromo": true
+  },
+  {
+   "id": 7072,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "20GB",
+   "dataGb": 20.0,
+   "voiceUnlim": false,
+   "promo": 9020,
+   "months": null,
+   "after": null,
+   "isPromo": false
+  },
+  {
+   "id": 7073,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 3960,
+   "months": 7,
+   "after": 25300,
+   "isPromo": true
+  },
+  {
+   "id": 7074,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "10GB",
+   "dataGb": 10.0,
+   "voiceUnlim": true,
+   "promo": 5940,
+   "months": 7,
+   "after": 29700,
+   "isPromo": true
+  },
+  {
+   "id": 7077,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 19120,
+   "months": 7,
+   "after": 53000,
+   "isPromo": true
+  },
+  {
    "id": 7078,
    "mvno": "프리티 (SKT, KT망)",
    "net": "SKT",
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 12100,
+   "promo": 8690,
    "months": 7,
    "after": 36300,
    "isPromo": true
@@ -3477,7 +3993,7 @@
    "data": "15GB",
    "dataGb": 15.0,
    "voiceUnlim": false,
-   "promo": 15620,
+   "promo": 12650,
    "months": 7,
    "after": 44000,
    "isPromo": true
@@ -3489,7 +4005,7 @@
    "data": "11GB",
    "dataGb": 11.0,
    "voiceUnlim": true,
-   "promo": 20680,
+   "promo": 17710,
    "months": 7,
    "after": 55990,
    "isPromo": true
@@ -3501,7 +4017,7 @@
    "data": "100GB",
    "dataGb": 100.0,
    "voiceUnlim": true,
-   "promo": 26840,
+   "promo": 23870,
    "months": 7,
    "after": 64020,
    "isPromo": true
@@ -3513,9 +4029,81 @@
    "data": "7GB",
    "dataGb": 7.0,
    "voiceUnlim": true,
-   "promo": 3000,
+   "promo": 2000,
    "months": 7,
    "after": 32340,
+   "isPromo": true
+  },
+  {
+   "id": 7083,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 3410,
+   "months": 7,
+   "after": 40040,
+   "isPromo": true
+  },
+  {
+   "id": 7084,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 8470,
+   "months": 7,
+   "after": 52030,
+   "isPromo": true
+  },
+  {
+   "id": 7085,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 14630,
+   "months": 7,
+   "after": 59950,
+   "isPromo": true
+  },
+  {
+   "id": 7086,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "10GB",
+   "dataGb": 10.0,
+   "voiceUnlim": false,
+   "promo": 550,
+   "months": 7,
+   "after": 9900,
+   "isPromo": true
+  },
+  {
+   "id": 7087,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "10GB",
+   "dataGb": 10.0,
+   "voiceUnlim": false,
+   "promo": 4400,
+   "months": null,
+   "after": null,
+   "isPromo": false
+  },
+  {
+   "id": 7088,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "5GB",
+   "dataGb": 5.0,
+   "voiceUnlim": false,
+   "promo": 10,
+   "months": 10,
+   "after": 5500,
    "isPromo": true
   },
   {
@@ -3579,6 +4167,54 @@
    "isPromo": true
   },
   {
+   "id": 7097,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 12760,
+   "months": 7,
+   "after": 27500,
+   "isPromo": true
+  },
+  {
+   "id": 7100,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 18700,
+   "months": 7,
+   "after": 44990,
+   "isPromo": true
+  },
+  {
+   "id": 7101,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 18700,
+   "months": 7,
+   "after": 44990,
+   "isPromo": true
+  },
+  {
+   "id": 7102,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 20680,
+   "months": 7,
+   "after": 55000,
+   "isPromo": true
+  },
+  {
    "id": 7103,
    "mvno": "프리티 (SKT, KT망)",
    "net": "KT",
@@ -3603,6 +4239,18 @@
    "isPromo": true
   },
   {
+   "id": 7105,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 24750,
+   "months": 7,
+   "after": 63800,
+   "isPromo": true
+  },
+  {
    "id": 7106,
    "mvno": "프리티 (SKT, KT망)",
    "net": "KT",
@@ -3615,6 +4263,30 @@
    "isPromo": true
   },
   {
+   "id": 7107,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "10GB",
+   "dataGb": 10.0,
+   "voiceUnlim": true,
+   "promo": 20020,
+   "months": 7,
+   "after": 46310,
+   "isPromo": true
+  },
+  {
+   "id": 7108,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 22000,
+   "months": 7,
+   "after": 56320,
+   "isPromo": true
+  },
+  {
    "id": 7109,
    "mvno": "프리티 (SKT, KT망)",
    "net": "KT",
@@ -3624,6 +4296,126 @@
    "promo": 10560,
    "months": 7,
    "after": 25300,
+   "isPromo": true
+  },
+  {
+   "id": 7110,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": true,
+   "promo": 14960,
+   "months": 7,
+   "after": 35530,
+   "isPromo": true
+  },
+  {
+   "id": 7111,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 19580,
+   "months": 7,
+   "after": 42790,
+   "isPromo": true
+  },
+  {
+   "id": 7113,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "20GB",
+   "dataGb": 20.0,
+   "voiceUnlim": false,
+   "promo": 1650,
+   "months": 7,
+   "after": 19800,
+   "isPromo": true
+  },
+  {
+   "id": 7114,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "30GB",
+   "dataGb": 30.0,
+   "voiceUnlim": false,
+   "promo": 11990,
+   "months": null,
+   "after": null,
+   "isPromo": false
+  },
+  {
+   "id": 7155,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 7920,
+   "months": 7,
+   "after": 33000,
+   "isPromo": true
+  },
+  {
+   "id": 7156,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 12980,
+   "months": 7,
+   "after": 44990,
+   "isPromo": true
+  },
+  {
+   "id": 7157,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 7700,
+   "months": 7,
+   "after": 29590,
+   "isPromo": true
+  },
+  {
+   "id": 7158,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 11550,
+   "months": 7,
+   "after": 37290,
+   "isPromo": true
+  },
+  {
+   "id": 7159,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 16610,
+   "months": 7,
+   "after": 49280,
+   "isPromo": true
+  },
+  {
+   "id": 7160,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 22770,
+   "months": 7,
+   "after": 57310,
    "isPromo": true
   },
   {
@@ -3660,18 +4452,6 @@
    "promo": 2200,
    "months": 10,
    "after": 18700,
-   "isPromo": true
-  },
-  {
-   "id": 7181,
-   "mvno": "유니컴즈",
-   "net": "LGU+",
-   "data": "4.5GB",
-   "dataGb": 4.5,
-   "voiceUnlim": true,
-   "promo": 10,
-   "months": 6,
-   "after": 18000,
    "isPromo": true
   },
   {
@@ -3891,15 +4671,87 @@
    "isPromo": true
   },
   {
+   "id": 7324,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 7480,
+   "months": 7,
+   "after": 28820,
+   "isPromo": true
+  },
+  {
+   "id": 7325,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 11440,
+   "months": 7,
+   "after": 36520,
+   "isPromo": true
+  },
+  {
+   "id": 7326,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 16500,
+   "months": 7,
+   "after": 48510,
+   "isPromo": true
+  },
+  {
    "id": 7327,
    "mvno": "찬스모바일",
    "net": "LGU+",
    "data": "180GB",
    "dataGb": 180.0,
    "voiceUnlim": true,
-   "promo": 14900,
+   "promo": 10500,
    "months": 7,
    "after": 66000,
+   "isPromo": true
+  },
+  {
+   "id": 7328,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 22660,
+   "months": 7,
+   "after": 56540,
+   "isPromo": true
+  },
+  {
+   "id": 7329,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 13750,
+   "months": 7,
+   "after": 45760,
+   "isPromo": true
+  },
+  {
+   "id": 7330,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "SKT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 19910,
+   "months": 7,
+   "after": 53790,
    "isPromo": true
   },
   {
@@ -3963,6 +4815,162 @@
    "isPromo": true
   },
   {
+   "id": 7380,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": true,
+   "promo": 13310,
+   "months": 7,
+   "after": 33550,
+   "isPromo": true
+  },
+  {
+   "id": 7381,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": true,
+   "promo": 15070,
+   "months": 7,
+   "after": 35530,
+   "isPromo": true
+  },
+  {
+   "id": 7382,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 15950,
+   "months": 7,
+   "after": 33000,
+   "isPromo": true
+  },
+  {
+   "id": 7383,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 15950,
+   "months": 7,
+   "after": 33000,
+   "isPromo": true
+  },
+  {
+   "id": 7385,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 16500,
+   "months": 7,
+   "after": 42790,
+   "isPromo": true
+  },
+  {
+   "id": 7386,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 18480,
+   "months": 7,
+   "after": 52800,
+   "isPromo": true
+  },
+  {
+   "id": 7387,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "100GB",
+   "dataGb": 100.0,
+   "voiceUnlim": true,
+   "promo": 18480,
+   "months": 7,
+   "after": 52800,
+   "isPromo": true
+  },
+  {
+   "id": 7389,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "11GB",
+   "dataGb": 11.0,
+   "voiceUnlim": true,
+   "promo": 22770,
+   "months": 7,
+   "after": 53790,
+   "isPromo": true
+  },
+  {
+   "id": 7390,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "7GB",
+   "dataGb": 7.0,
+   "voiceUnlim": true,
+   "promo": 7920,
+   "months": 7,
+   "after": 32340,
+   "isPromo": true
+  },
+  {
+   "id": 7391,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "110GB",
+   "dataGb": 110.0,
+   "voiceUnlim": true,
+   "promo": 20900,
+   "months": 7,
+   "after": 52800,
+   "isPromo": true
+  },
+  {
+   "id": 7392,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "200GB",
+   "dataGb": 200.0,
+   "voiceUnlim": true,
+   "promo": 29700,
+   "months": 7,
+   "after": 59400,
+   "isPromo": true
+  },
+  {
+   "id": 7393,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "200GB",
+   "dataGb": 200.0,
+   "voiceUnlim": true,
+   "promo": 29700,
+   "months": 7,
+   "after": 59400,
+   "isPromo": true
+  },
+  {
+   "id": 7394,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "200GB",
+   "dataGb": 200.0,
+   "voiceUnlim": true,
+   "promo": 27500,
+   "months": 7,
+   "after": 57200,
+   "isPromo": true
+  },
+  {
    "id": 7395,
    "mvno": "프리티 (SKT, KT망)",
    "net": "KT",
@@ -3973,6 +4981,30 @@
    "months": 7,
    "after": 25300,
    "isPromo": true
+  },
+  {
+   "id": 7402,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "15GB",
+   "dataGb": 15.0,
+   "voiceUnlim": false,
+   "promo": 3740,
+   "months": null,
+   "after": null,
+   "isPromo": false
+  },
+  {
+   "id": 7403,
+   "mvno": "프리티 (SKT, KT망)",
+   "net": "KT",
+   "data": "20GB",
+   "dataGb": 20.0,
+   "voiceUnlim": false,
+   "promo": 5610,
+   "months": null,
+   "after": null,
+   "isPromo": false
   },
   {
    "id": 7410,
@@ -4119,13 +5151,25 @@
    "isPromo": true
   },
   {
+   "id": 7505,
+   "mvno": "KCT (티플러스)",
+   "net": "LGU+",
+   "data": "150GB",
+   "dataGb": 150.0,
+   "voiceUnlim": true,
+   "promo": 26900,
+   "months": null,
+   "after": null,
+   "isPromo": false
+  },
+  {
    "id": 7521,
    "mvno": "아시아모바일",
    "net": "LGU+",
    "data": "180GB",
    "dataGb": 180.0,
    "voiceUnlim": true,
-   "promo": 19800,
+   "promo": 22000,
    "months": 7,
    "after": 58300,
    "isPromo": true
@@ -4236,18 +5280,6 @@
    "promo": 11900,
    "months": 7,
    "after": 58300,
-   "isPromo": true
-  },
-  {
-   "id": 7598,
-   "mvno": "유니컴즈",
-   "net": "SKT",
-   "data": "10GB",
-   "dataGb": 10.0,
-   "voiceUnlim": true,
-   "promo": 5000,
-   "months": 7,
-   "after": 33000,
    "isPromo": true
   }
  ]
