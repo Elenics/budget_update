@@ -1,7 +1,7 @@
 {
-  "versionCode": 225,
-  "versionName": "2.25",
-  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.25/app.apk",
+  "versionCode": 226,
+  "versionName": "2.26",
+  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.26/app.apk",
   "mandatory": false,
-  "notes": "계정을 고르면 목록이 접히도록 수정 (장부·분류와 같은 동작, 검수 카드와 거래 상세 모두)"
+  "notes": "알림에 엉뚱한 가게 이름이 뜨던 문제 수정 / 알림에서 장부 바로 선택 / 장부 미기입 알림(12:30, 21:00)"
 }
