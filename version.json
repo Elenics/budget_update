@@ -1,7 +1,7 @@
 {
-  "versionCode": 231,
-  "versionName": "2.31",
-  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.31/app.apk",
+  "versionCode": 232,
+  "versionName": "2.32",
+  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.32/app.apk",
   "mandatory": false,
-  "notes": "AI 화면이 가려지던 문제를 고쳤어요"
+  "notes": "은행 출금 알림의 받는 곳을 가게 이름으로 읽고, 잘못 저장된 이름을 바로잡아요"
 }
