@@ -1,7 +1,7 @@
 {
-  "versionCode": 233,
-  "versionName": "2.33",
-  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.33/app.apk",
+  "versionCode": 234,
+  "versionName": "2.34",
+  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.34/app.apk",
   "mandatory": false,
-  "notes": "자주 쓰는 계정·분류 4개만 먼저 보여주고 글씨를 키웠어요"
+  "notes": "자주 쓰는 계정·분류를 여러 주에 걸쳐 쓴 순서로 보여줘요"
 }
