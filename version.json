@@ -1,7 +1,7 @@
 {
-  "versionCode": 226,
-  "versionName": "2.26",
-  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.26/app.apk",
+  "versionCode": 227,
+  "versionName": "2.27",
+  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.27/app.apk",
   "mandatory": false,
-  "notes": "알림에 엉뚱한 가게 이름이 뜨던 문제 수정 / 알림에서 장부 바로 선택 / 장부 미기입 알림(12:30, 21:00)"
+  "notes": "삼성카드로 결제한 내역이 은행 계좌로 잘못 기록되던 문제를 고쳤어요. ①카드 끝 4자리가 없는 알림은 '삼성카드'처럼 결제수단까지 구분해 기억해요 ②계정을 바꾸지 않고 저장할 때는 계정을 새로 기억하지 않아요 ③삼성전자·현대백화점·롯데마트 같은 이름은 카드사로 읽지 않아요."
 }
