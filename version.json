@@ -1,7 +1,7 @@
 {
-  "versionCode": 230,
-  "versionName": "2.30",
-  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.30/app.apk",
+  "versionCode": 231,
+  "versionName": "2.31",
+  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.31/app.apk",
   "mandatory": false,
-  "notes": "AI에게 묻기와 월 결산이 생겼어요"
+  "notes": "AI 화면이 가려지던 문제를 고쳤어요"
 }
