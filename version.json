@@ -1,7 +1,7 @@
 {
-  "versionCode": 228,
-  "versionName": "2.28",
-  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.28/app.apk",
+  "versionCode": 229,
+  "versionName": "2.29",
+  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.29/app.apk",
   "mandatory": false,
-  "notes": "같은 가게를 더 잘 알아봅니다"
+  "notes": "AI에게 묻기와 월 결산이 생겼어요"
 }
