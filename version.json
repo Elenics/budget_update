@@ -1,7 +1,7 @@
 {
-  "versionCode": 232,
-  "versionName": "2.32",
-  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.32/app.apk",
+  "versionCode": 233,
+  "versionName": "2.33",
+  "apkUrl": "https://github.com/Elenics/budget_update/releases/download/v2.33/app.apk",
   "mandatory": false,
-  "notes": "은행 출금 알림의 받는 곳을 가게 이름으로 읽고, 잘못 저장된 이름을 바로잡아요"
+  "notes": "자주 쓰는 계정·분류 4개만 먼저 보여주고 글씨를 키웠어요"
 }
